@@ -97,7 +97,7 @@
       border: none;
       color: var(--text);
       font-size: 0.85rem;
-      width: 195px;
+      width: 265px;
       outline: none;
     }
 
@@ -643,7 +643,7 @@
     }
 
     async function enviarComando(modo, color, brillo_pct) {
-      const baseUrl = document.getElementById('apiUrl').value.trim();
+      const baseUrl = document.getElementById('apiUrl').value.trim().replace(/\/+$/, '');
       const statusText = document.getElementById('statusText');
       const lastSent = document.getElementById('lastSent');
 
